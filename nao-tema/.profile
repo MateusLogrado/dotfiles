@@ -7,5 +7,7 @@ export PAGER=less
 export ENV="$HOME/.okshrc"
 export HISTFILE="$HOME/.oksh_history"
 export HISTSIZE=5000
+export PATH="$HOME/.npm-global/bin:$PATH" 
+
 
 [ -r "$ENV" ] && . "$ENV"

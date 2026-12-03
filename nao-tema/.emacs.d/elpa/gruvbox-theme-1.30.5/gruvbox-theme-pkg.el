@@ -1,0 +1,2 @@
+;; Generated package description from gruvbox-theme.el  -*- no-byte-compile: t; lexical-binding:t -*-
+(define-package "gruvbox-theme" "1.30.5" "A retro-groove colour theme for Emacs" '((autothemer "0.2.19")) :commit "ba1f46df59a323e6580d75d980a8ce9c59f2c10a" :authors '(("Jason Milkins" . "jasonm23@gmail.com")) :maintainer '("Jason Milkins" . "jasonm23@gmail.com") :url "https://github.com/greduan/emacs-theme-gruvbox")

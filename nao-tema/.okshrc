@@ -8,7 +8,7 @@ export HISTFILE="$HOME/.oksh_history"
 export HISTSIZE=5000
 
 # Prompt dinamico (usuario@host:diretorio $ )
-_host="${HOSTNAME:-$(hostname -s)}"
+_host="${HOSTNAME:-$(hostname)}"
 PS1='${USER}@${_host}:$(printf "%s" "$PWD" | sed "s|^$HOME|~|") $ '
 
 alias ls='ls --color=auto'

@@ -32,11 +32,19 @@
     },
   "ui_font_family": "Terminus (TTF)",
   "buffer_line_height": "comfortable",
-  "icon_theme": "Material Icon Theme",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
   "buffer_font_family": "Terminus (TTF)",
   "ui_font_size": 16.0,
   "buffer_font_size": 18.0,
-  "theme": "Gruvbox Dark",
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Gruvbox Dark"
+  },
   "languages": {
       "Angular": {
         "tab_size": 2,

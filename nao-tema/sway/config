@@ -186,7 +186,7 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
     # Special key to take a screenshot with grim
-    bindsym Print exec grim -g "$(slurp)" - | wl-copy -t image/png
+    bindsym $mod+p exec grim -g "$(slurp)" - | wl-copy -t image/png
     bindsym Shift+Print exec grim -g "$(slurp)" ~/Imagens/$(date +%F_%H-%M-%S).png
 
 default_border pixel 2
